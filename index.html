@@ -36,6 +36,11 @@
   .eyebrow{font-size:.75rem;letter-spacing:.18em;text-transform:uppercase;color:var(--rose);font-weight:500;margin-bottom:14px}
   h1{font-size:3rem;line-height:1.1;font-weight:700;color:var(--navy);margin-bottom:22px}
   h1 span{color:var(--rose);display:block}
+  .roles{display:flex;flex-direction:column;gap:8px;margin:-6px 0 24px;padding-left:14px;border-left:3px solid var(--rose)}
+  .role{font-size:.95rem;line-height:1.4}
+  .role strong{color:var(--navy);font-weight:600}
+  .role span{color:var(--muted)}
+  .role span:before{content:" · "}
   .hero p{color:#333;margin-bottom:14px;font-size:.95rem}
   .hero p strong{color:var(--navy)}
   .photo{width:240px;border:4px solid #fff;outline:1px solid var(--line);box-shadow:0 10px 30px rgba(18,58,94,.18);border-radius:6px}
@@ -119,7 +124,11 @@
     <div>
       <div class="eyebrow">Environmental Engineer &amp; Air Quality Researcher</div>
       <h1>Rabia <span>Haque</span></h1>
-      <p>Research Assistant at the <strong>Bangladesh University of Engineering &amp; Technology (BUET)</strong>, helping build Bangladesh's <strong>Chemical Speciation Network</strong> for fine particulate matter, deploying SuperSASS samplers, and developing training in air quality and AERMOD dispersion modelling.</p>
+      <div class="roles">
+        <div class="role"><strong>Research Assistant</strong><span>Bangladesh University of Engineering &amp; Technology (BUET)</span></div>
+        <div class="role"><strong>Adjunct Lecturer</strong><span>Presidency University, Bangladesh</span></div>
+      </div>
+      <p>At <strong>BUET</strong>, I help build Bangladesh's <strong>Chemical Speciation Network</strong> for fine particulate matter, deploying SuperSASS samplers, and developing training in air quality and AERMOD dispersion modelling.</p>
       <p>B.Eng. in Civil Engineering (Environmental &amp; Transport) from BUET. My research focuses on PM<sub>2.5</sub>, black carbon and ultrafine particle exposure in schools, low-cost sensor monitoring, source apportionment, and the health and social impacts of air pollution.</p>
       <div class="btns">
         <a class="btn solid" href="Rabia_Haque_CV.pdf" target="_blank">CV</a>
