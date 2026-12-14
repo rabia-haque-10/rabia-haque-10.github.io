@@ -108,6 +108,7 @@
       <a href="#experience">Experience</a>
       <a href="#publications">Publications</a>
       <a href="#skills">Skills</a>
+      <a href="Rabia_Haque_CV.pdf" target="_blank">CV</a>
       <a href="#contact">Contact</a>
     </nav>
   </div>
@@ -121,10 +122,12 @@
       <p>Research Assistant at the <strong>Bangladesh University of Engineering &amp; Technology (BUET)</strong>, helping build Bangladesh's <strong>Chemical Speciation Network</strong> for fine particulate matter, deploying SuperSASS samplers, and developing training in air quality and AERMOD dispersion modelling.</p>
       <p>B.Eng. in Civil Engineering (Environmental &amp; Transport) from BUET. My research focuses on PM<sub>2.5</sub>, black carbon and ultrafine particle exposure in schools, low-cost sensor monitoring, source apportionment, and the health and social impacts of air pollution.</p>
       <div class="btns">
-        <a class="btn solid" href="#publications">Publications</a>
-        <a class="btn" href="#research">Research</a>
-        <a class="btn" href="https://github.com/rabia-haque-10">GitHub</a>
-        <a class="btn" href="#contact">Contact</a>
+        <a class="btn solid" href="Rabia_Haque_CV.pdf" target="_blank">CV</a>
+        <a class="btn" href="mailto:rabiaanonna@gmail.com">Email</a>
+        <a class="btn" href="https://scholar.google.com/citations?user=jW3NOm8AAAAJ&amp;hl=en" target="_blank">Google Scholar</a>
+        <a class="btn" href="https://www.linkedin.com/in/rabia-haque-32bb97210" target="_blank">LinkedIn</a>
+        <a class="btn" href="https://www.researchgate.net/profile/Rabia-Haque-Anonna" target="_blank">ResearchGate</a>
+        <a class="btn" href="https://github.com/rabia-haque-10" target="_blank">GitHub</a>
       </div>
     </div>
     <img class="photo" src="profile.jpg" alt="Portrait of Rabia Haque">
@@ -258,8 +261,13 @@
     <h2>Contact</h2><div class="rule"></div>
     <p class="lead" style="margin:0 auto 6px">I'm happy to hear about research collaborations and PhD opportunities in air quality and exposure science.</p>
     <p style="color:var(--muted);font-size:.9rem">Department of Civil Engineering, BUET · Dhaka, Bangladesh</p>
+    <p style="font-size:1rem;margin-top:10px"><a href="mailto:rabiaanonna@gmail.com"><strong>rabiaanonna@gmail.com</strong></a></p>
     <div class="btns">
-      <a class="btn solid" href="https://github.com/rabia-haque-10">GitHub</a>
+      <a class="btn solid" href="Rabia_Haque_CV.pdf" target="_blank">Download CV</a>
+      <a class="btn" href="https://scholar.google.com/citations?user=jW3NOm8AAAAJ&amp;hl=en" target="_blank">Google Scholar</a>
+      <a class="btn" href="https://www.linkedin.com/in/rabia-haque-32bb97210" target="_blank">LinkedIn</a>
+      <a class="btn" href="https://www.researchgate.net/profile/Rabia-Haque-Anonna" target="_blank">ResearchGate</a>
+      <a class="btn" href="https://github.com/rabia-haque-10" target="_blank">GitHub</a>
     </div>
   </div>
 </section>
@@ -267,7 +275,7 @@
 <footer>© 2026 Rabia Haque · Dhaka, Bangladesh</footer>
 
 <script>
-  const links=[...document.querySelectorAll('nav a')];
+  const links=[...document.querySelectorAll('nav a[href^="#"]')];
   const secs=links.map(a=>document.querySelector(a.getAttribute('href')));
   addEventListener('scroll',()=>{let i=0;secs.forEach((s,k)=>{if(s.getBoundingClientRect().top<120)i=k});links.forEach((a,k)=>a.classList.toggle('active',k===i))});
   links.forEach(a=>a.addEventListener('click',()=>document.querySelector('nav').classList.remove('open')));
